@@ -7,16 +7,16 @@ Inżynier z praktycznym doświadczeniem w automatyzacji obiegu danych, integracj
 ---
 
 ### 🛠 Narzędzia i Technologie:
-* **Skrypty & Programowanie:** Python 3 (OCI SDK, automatyzacja zadań, parsowanie JSON/CSV), Bash, JavaScript (węzły Code w n8n), podstawy SQL
+* **Skrypty & Programowanie:** Python 3 (OCI SDK, automatyzacja zadań, parsowanie JSON/CSV), Bash, JavaScript (węzły Code w n8n)
 * **Orkiestracja & Integracje:** n8n (produkcyjne scenariusze >100 węzłów, webhooki ACK 202, centralny Error Handling), Make, REST API
 * **Systemy & Chmura:** Linux Mint / Ubuntu, Oracle Cloud Infrastructure (OCI Always Free / ARM), wirtualizacja VirtualBox
-* **Systemy Biznesowe & ERP:** Subiekt GT (utrzymanie bazy >1 500 kartotek, fakturowanie, synchronizacja magazynowa), Notion (bazy wiedzy SOP)
+* **Systemy Biznesowe & ERP:** Subiekt GT (utrzymanie bazy >1 500 kartotek, fakturowanie, synchronizacja magazynowa)
 * **Sieci & Administracja:** Diagnostyka sieciowa (LAN/WAN, DNS, routing), SSH, Git
 
 ---
 
 ### 📂 Wyróżnione projekty i portfolio:
-* 🌐 **[Oficjalne Portfolio Online (robsonovski.github.io)](https://robsonovski.github.io):** Nowoczesna strona portfolio z case studies wdrożeń, metrykami, architekturą potoków i procedurami SOP.
+* 🌐 **[Oficjalne Portfolio Online (robsonovski.github.io)](https://robsonovski.github.io):** Strona portfolio z opisem projektów i architekturą potoków n8n.
 * 🚀 **[it-automations-and-scripts](https://github.com/robsonovski/it-automations-and-scripts):** Autonomiczny provisioning instancji chmurowych w Pythonie (OCI SDK) oraz wzorcowy potok obsługi błędów i alertowania w n8n.
 
 ---
